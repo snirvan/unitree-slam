@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# ROS 2
+*.bag
+*.db
+build/
+install/
+log/
+
+# MuJoCo
+*.avi
+*.mp4
+
+# SLAM maps
+my_atlas*
+*.osa
+
+# macOS junk
+.DS_Store
+
+# Docker
+*.log

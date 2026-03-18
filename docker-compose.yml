@@ -1,0 +1,15 @@
+services:
+  unitree-slam:
+    build: .
+    platform: linux/amd64
+    network_mode: host
+    environment:
+      - ROS_DOMAIN_ID=55
+    volumes:
+      - ./config:/workspace/config
+      - ./scripts:/workspace/scripts
+      - ./maps:/workspace/maps
+    ports:
+      - "8765:8765"
+    stdin_open: true
+    tty: true
